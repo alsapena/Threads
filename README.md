@@ -7,7 +7,7 @@ opacidad baja, como si fueran hilos reales.
 
 ## Captura
 
-![Simulación](captura.png)
+![Simulación](Captura.PNG)
 
 ## Cómo funciona
 
